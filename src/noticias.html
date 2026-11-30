@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerir notícias</title>
+    <link rel="stylesheet" href="/style/admin.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Portal Admin</h2>
+        <nav>
+            <a href="index.html">Painel</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="noticias.html" class="active">Notícias</a>
+            <a href="cursos.html">Cursos</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <div class="topbar">
+            <h1>Gestão de notícias</h1>
+        </div>
+
+        <section class="card">
+            <h2 id="form-titulo">Criar notícia</h2>
+
+                        
+            <form id="noticia-form">
+                <input type="hidden" id="noticia-id">
+
+                <input
+                    id="titulo"
+                    type="text"
+                    placeholder="Título da notícia"
+                    required
+                >
+
+                <textarea
+                    id="conteudo"
+                    placeholder="Conteúdo da notícia"
+                    required
+                ></textarea>
+
+                <input
+                    id="categoria"
+                    type="text"
+                    placeholder="Categoria"
+                    required
+                >
+
+                <label for="imagem">Imagem da notícia</label>
+
+                <input
+                    id="imagem"
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp,image/gif"
+                >
+
+                <button type="submit">Guardar notícia</button>
+
+                <button
+                    type="button"
+                    class="secondary"
+                    id="cancelar-edicao"
+                    hidden
+                >
+                    Cancelar edição
+                </button>
+            </form>
+
+            </form>
+
+            <p class="message" id="mensagem"></p>
+        </section>
+
+        <section class="card">
+            <h2>Notícias existentes</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Título</th>
+                            <th>Categoria</th>
+                            <th>Data</th>
+                            <th>Acções</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-noticias"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="/src/js/admin.js"></script>
+<script src="/src/js/noticias.js"></script>
+
+</body>
+</html>

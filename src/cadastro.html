@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastrar-se | Portal Académico</title>
+
+    <link rel="stylesheet" href="/style/login.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <div class="login-header">
+                <h1>Portal Académico</h1>
+                <p>Cria a tua conta para continuar</p>
+            </div>
+
+            <form id="cadastro-form">
+
+                <div class="form-group">
+                    <label for="name">Nome completo</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Introduza o seu nome"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemplo@email.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Palavra-passe</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Crie uma palavra-passe"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirmar palavra-passe</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Repita a palavra-passe"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <p id="mensagem" class="message"></p>
+
+                <button type="submit" id="cadastro-button">
+                    Criar conta
+                </button>
+
+            </form>
+
+            <p class="register-link">
+                Já tens uma conta?
+                <a href="/login.html">Iniciar sessão</a>
+            </p>
+
+            <a href="/index.html" class="back-link">
+                Voltar à página inicial
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="/src/js/cadastro.js"></script>
+
+</body>
+</html>

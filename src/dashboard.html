@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo</title>
+    <link rel="stylesheet" href="/style/admin.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Portal Admin</h2>
+
+        <nav>
+            <a href="index.html" class="active">Painel</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="cursos.html">Cursos</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <div class="topbar">
+            <h1>Painel administrativo</h1>
+        </div>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total de eventos</h3>
+                <strong id="total-eventos">0</strong>
+            </div>
+
+            <div class="card">
+                <h3>Total de notícias</h3>
+                <strong id="total-noticias">0</strong>
+            </div>
+
+            <div class="card">
+                <h3>Total de cursos</h3>
+                <strong id="total-cursos">0</strong>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Gestão do portal</h2>
+            <p>Selecciona uma secção no menu para gerir os conteúdos.</p>
+        </section>
+
+    </main>
+</div>
+
+<script src="/src/js/admin.js"></script>
+<script src="/src/js/dashboard.js"></script>
+
+</body>
+</html>

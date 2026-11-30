@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Académico</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO E NAVEGAÇÃO PRINCIPAL -->
+    <header class="header-principal">
+        <div class="header-container">
+
+            <!-- LOGOTIPO -->
+            <div class="logo">
+                <h2>Portal<span>Académico</span></h2>
+            </div>
+            <!-- FIM LOGOTIPO -->
+
+            <!-- MENU DE NAVEGAÇÃO -->
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#inicio" class="ativo">Início</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#eventos">Eventos</a></li>
+                    <li><a href="#noticias">Notícias</a></li>
+                    <li><a href="#inscricoes">Inscrições</a></li>
+                </ul>
+            </nav>
+            <!-- FIM MENU DE NAVEGAÇÃO -->
+
+            <!-- BOTÃO PAINEL ADMIN -->
+            <div class="header-acoes">
+                <a href="admin.html" class="btn-admin">Painel Admin</a>
+            </div>
+            <!-- FIM BOTÃO PAINEL ADMIN -->
+
+        </div>
+    </header>
+    <!-- FIM CABEÇALHO E NAVEGAÇÃO PRINCIPAL -->
+
+
+    <main>
+
+        <!-- SEÇÃO HERO / PÁGINA INICIAL -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-container">
+
+                <!-- TEXTO DO HERO -->
+                <div class="hero-texto">
+                    <span class="badge-hero">
+                        Plataforma Oficial de Ensino
+                    </span>
+
+                    <h1>
+                        Aprenda Novas Habilidades e Avance no Seu Futuro.
+                    </h1>
+
+                    <p>
+                        Explore cursos académicos, participe em conferências
+                        e workshops, acompanhe as últimas notícias do campus
+                        e faça a sua inscrição online.
+                    </p>
+
+                    <div class="hero-botoes">
+                        <a href="#cursos" class="btn-primario">
+                            Explorar Cursos
+                        </a>
+
+                        <a href="#inscricoes" class="btn-secundario">
+                            Fazer Inscrição
+                        </a>
+                    </div>
+                </div>
+                <!-- FIM TEXTO DO HERO -->
+
+                <!-- IMAGEM DO HERO -->
+                <div class="hero-imagem">
+                    <img
+                        src="/n1.jpg"
+                        alt="Estudante no Portal Académico"
+                    >
+                </div>
+                <!-- FIM IMAGEM DO HERO -->
+
+            </div>
+        </section>
+        <!-- FIM SEÇÃO HERO -->
+
+
+        <!-- SEÇÃO DE CURSOS -->
+        <div id="cursos" class="container-curser">
+
+            <!-- TÍTULO PRINCIPAL -->
+            <h2>Cursos mais Populares</h2>
+            <!-- FIM TÍTULO PRINCIPAL -->
+
+            <p>Os cursos que muitos estão fazendo</p>
+
+            <!-- LISTA DE CURSOS CARREGADOS PELA API -->
+            <div class="lists-total" id="lista-cursos">
+                <!-- Os cursos serão carregados pela API -->
+            </div>
+            <!-- FIM LISTA DE CURSOS -->
+
+        </div>
+        <!-- FIM SEÇÃO DE CURSOS -->
+
+
+        <!-- SEÇÃO DE EVENTOS ACADÉMICOS -->
+        <section id="eventos" class="eventos-section">
+            <div class="container-padrao">
+
+                <!-- TÍTULO EVENTOS -->
+                <div class="cabecalho-secao">
+                    <h2>Eventos Académicos</h2>
+
+                    <p>
+                        Descubra e participe nas melhores conferências,
+                        workshops e feiras científicas
+                    </p>
+                </div>
+                <!-- FIM TÍTULO EVENTOS -->
+
+                <!-- LISTA DE EVENTOS CARREGADOS PELA API -->
+                <div class="eventos-grid" id="lista-eventos">
+                    <!-- Os eventos serão carregados pela API -->
+                </div>
+                <!-- FIM LISTA DE EVENTOS -->
+
+            </div>
+        </section>
+        <!-- FIM SEÇÃO DE EVENTOS ACADÉMICOS -->
+
+
+        <!-- SEÇÃO DE NOTÍCIAS -->
+        <section id="noticias" class="noticias-section">
+            <div class="container-padrao">
+
+                <!-- TÍTULO NOTÍCIAS -->
+                <div class="cabecalho-secao">
+                    <h2>Notícias & Editais</h2>
+
+                    <p>
+                        Fique por dentro das atualizações e comunicados
+                        da instituição
+                    </p>
+                </div>
+                <!-- FIM TÍTULO NOTÍCIAS -->
+
+                <!-- NOTÍCIAS CARREGADAS PELA API -->
+                <div class="noticias-grid" id="lista-noticias">
+                    <!-- As notícias serão carregadas pela API -->
+                </div>
+                <!-- FIM NOTÍCIAS -->
+
+            </div>
+        </section>
+        <!-- FIM SEÇÃO DE NOTÍCIAS -->
+
+
+        <!-- SEÇÃO DE INSCRIÇÕES -->
+        <section id="inscricoes" class="inscricoes-section">
+            <div class="container-padrao">
+
+                <div class="inscricao-box">
+
+                    <!-- INFORMAÇÕES DA INSCRIÇÃO -->
+                    <div class="inscricao-info">
+
+                        <span class="badge-hero">
+                            Matrículas Abertas
+                        </span>
+
+                        <h2>Faça a sua Inscrição Online</h2>
+
+                        <p>
+                            Preencha o formulário ao lado para garantir
+                            a sua vaga nos nossos cursos ou eventos
+                            académicos. A confirmação é enviada
+                            imediatamente.
+                        </p>
+
+                        <ul class="lista-beneficios">
+                            <li>Certificado reconhecido ao concluir</li>
+                            <li>Acesso vitalício aos materiais</li>
+                            <li>Suporte direto com os professores</li>
+                        </ul>
+
+                    </div>
+                    <!-- FIM INFORMAÇÕES DA INSCRIÇÃO -->
+
+
+                    <!-- FORMULÁRIO DE INSCRIÇÃO -->
+                    <form
+                        class="form-inscricao"
+                        action="#"
+                        method="POST"
+                    >
+
+                        <div class="campo-grupo">
+                            <label for="nome">Nome Completo</label>
+
+                            <input
+                                type="text"
+                                id="nome"
+                                name="nome"
+                                placeholder="Ex: João Manuel"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="campo-grupo">
+                            <label for="email">E-mail</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Ex: joao@email.com"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="campo-grupo">
+                            <label for="telefone">Telefone</label>
+
+                            <input
+                                type="tel"
+                                id="telefone"
+                                name="telefone"
+                                placeholder="Ex: 923 000 000"
+                                required
+                            >
+                        </div>
+
+
+                        <!-- OPÇÕES A SEREM CARREGADAS DINAMICAMENTE -->
+                        <div class="campo-grupo">
+                            <label for="opcao">
+                                Selecione o Curso ou Evento
+                            </label>
+
+                            <select
+                                id="opcao"
+                                name="opcao"
+                                required
+                            >
+                                <option value="">
+                                    -- Escolha uma opção --
+                                </option>
+                            </select>
+                        </div>
+                        <!-- FIM OPÇÕES DINÂMICAS -->
+
+
+                        <button
+                            type="submit"
+                            class="btn-primario btn-full"
+                        >
+                            Confirmar Inscrição
+                        </button>
+
+                    </form>
+                    <!-- FIM FORMULÁRIO DE INSCRIÇÃO -->
+
+                </div>
+
+            </div>
+        </section>
+        <!-- FIM SEÇÃO DE INSCRIÇÕES -->
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer-principal">
+        <div class="container-padrao footer-grid">
+
+            <div class="footer-col">
+                <h3>PortalAcadémico</h3>
+
+                <p>
+                    Conectando estudantes ao conhecimento e às melhores
+                    oportunidades académicas.
+                </p>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#eventos">Eventos</a></li>
+                    <li><a href="#noticias">Notícias</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Administração</h4>
+
+                <ul>
+                    <li>
+                        <a href="admin.html">
+                            Aceder ao Painel Admin
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#inscricoes">
+                            Nova Inscrição
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Portal Académico.
+                Todos os direitos reservados.
+            </p>
+        </div>
+
+    </footer>
+    <!-- FIM RODAPÉ -->
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/src/js/script.js"></script>
+
+</body>
+</html>

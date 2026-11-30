@@ -1,0 +1,724 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #F8F9FC;
+    color: #1E293B;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container-padrao {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* CABEÇALHO PRINCIPAL */
+.header-principal {
+    background-color: #ffffff;
+    border-bottom: 1px solid #E2E8F0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    font-size: 22px;
+    color: #1E293B;
+}
+
+.logo span {
+    color: #635BFF;
+}
+
+.menu-nav ul {
+    display: flex;
+    gap: 28px;
+}
+
+.menu-nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748B;
+    transition: color 0.2s;
+}
+
+.menu-nav a:hover,
+.menu-nav a.ativo {
+    color: #635BFF;
+}
+
+.btn-admin {
+    background-color: #EEF2FF;
+    color: #635BFF;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* BOTÕES PADRÃO */
+.btn-primario {
+    display: inline-block;
+    background-color: #635BFF;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secundario {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1E293B;
+    border: 1px solid #CBD5E1;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* SEÇÃO HERO */
+.hero-section {
+    background-color: #F3F0FF;
+    padding: 60px 0;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.badge-hero {
+    display: inline-block;
+    background-color: #E0E7FF;
+    color: #4F46E5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: #0F172A;
+}
+
+.hero-texto p {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.hero-botoes {
+    display: flex;
+    gap: 12px;
+}
+
+.hero-imagem {
+    position: relative;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.hero-card-flutuante {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    background-color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-card-flutuante strong {
+    font-size: 20px;
+    color: #635BFF;
+}
+
+.hero-card-flutuante span {
+    font-size: 12px;
+    color: #64748B;
+}
+
+/* CATEGORIAS POPULARES */
+.categorias-section {
+    padding: 50px 0;
+}
+
+.cabecalho-secao {
+    margin-bottom: 25px;
+}
+
+.cabecalho-secao h2 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.cabecalho-secao p {
+    font-size: 14px;
+    color: #64748B;
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.categoria-card {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.categoria-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.categoria-card p {
+    font-size: 13px;
+    color: #475569;
+}
+
+.cat-roxo { background-color: #EDE9FE; }
+.cat-verde { background-color: #DCFCE7; }
+.cat-rosa { background-color: #FCE7F3; }
+.cat-amarelo { background-color: #FEF3C7; }
+
+/* ==================================================
+   SEU CÓDIGO ORIGINAL DE CURSOS (MANTIDO INTACTO)
+   ================================================== */
+.container-curser {
+    background-color: #E6E6FA;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-radius: 12px;
+}
+
+.container-curser > p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Grid que alinha os cards da esquerda para a direita */
+.lists-total {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 colunas iguais */
+    gap: 20px; /* Espaço entre os cards */
+    margin-top: 25px;
+}
+
+.list-curser {
+    background-color: #fff;
+    width: 100%; /* Ocupa 100% da coluna do grid */
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Garante que a imagem respeite a borda arredondada */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.list-curser > img {
+    width: 100%;
+    height: 140px; /* Altura fixa fica melhor que % para imagens de capa */
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-info h2 {
+    font-size: 15px;
+}
+
+.professor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.professor img {
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+.professor p {
+    font-size: 12px;
+    color: #666;
+}
+
+.preco {
+    font-weight: bold;
+    font-size: 14px;
+    color: #222;
+}
+/* ================================================== */
+
+/* SEÇÃO DE EVENTOS */
+.eventos-section {
+    padding: 60px 0;
+}
+
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.evento-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.evento-data {
+    min-width: 68px;
+    height: 76px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.data-rosa { background-color: #FCE7F3; color: #DB2777; }
+.data-azul { background-color: #E0F2FE; color: #0284C7; }
+.data-laranja { background-color: #FFEDD5; color: #EA580C; }
+
+.evento-data .mes {
+    font-size: 11px;
+}
+
+.evento-data .dia {
+    font-size: 22px;
+}
+
+.evento-detalhes h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.tag-evento {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.tag-rosa { background-color: #FCE7F3; color: #DB2777; }
+.tag-azul { background-color: #E0F2FE; color: #0284C7; }
+.tag-laranja { background-color: #FFEDD5; color: #EA580C; }
+
+.evento-local {
+    font-size: 12px;
+    color: #64748B;
+}
+
+/* SEÇÃO DE NOTÍCIAS */
+.noticias-section {
+    padding: 40px 0 60px;
+}
+
+.noticias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.noticia-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.noticia-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.noticia-conteudo {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.noticia-categoria {
+    font-size: 11px;
+    font-weight: bold;
+    color: #635BFF;
+    text-transform: uppercase;
+}
+
+.noticia-conteudo h3 {
+    font-size: 16px;
+}
+
+.noticia-conteudo p {
+    font-size: 13px;
+    color: #64748B;
+}
+
+.noticia-data {
+    font-size: 12px;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+/* SEÇÃO DE INSCRIÇÕES */
+.inscricoes-section {
+    padding: 40px 0 70px;
+}
+
+.inscricao-box {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.inscricao-info h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.inscricao-info p {
+    font-size: 14px;
+    color: #64748B;
+    margin-bottom: 20px;
+}
+
+.lista-beneficios li {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #334155;
+    padding-left: 16px;
+    border-left: 3px solid #635BFF;
+}
+
+.form-inscricao {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-grupo label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.campo-grupo input,
+.campo-grupo select {
+    padding: 11px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #F8FAFC;
+}
+
+/* RODAPÉ */
+.footer-principal {
+    background-color: #0F172A;
+    color: #CBD5E1;
+    padding-top: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.footer-col p,
+.footer-col li {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #1E293B;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* ==================================================
+   ESTILOS DO PAINEL ADMINISTRATIVO (admin.html)
+   ================================================== */
+.admin-layout {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #E2E8F0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.admin-logo h2 {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-logo span {
+    color: #635BFF;
+}
+
+.admin-menu li {
+    margin-bottom: 10px;
+}
+
+.admin-menu a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748B;
+}
+
+.admin-menu a.ativo,
+.admin-menu a:hover {
+    background-color: #EEF2FF;
+    color: #635BFF;
+}
+
+.admin-voltar a {
+    font-size: 13px;
+    font-weight: bold;
+    color: #635BFF;
+}
+
+.admin-conteudo {
+    padding: 30px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.admin-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.kpi-card {
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.kpi-card h3 {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.kpi-numero {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0F172A;
+}
+
+.kpi-roxo { background-color: #EDE9FE; }
+.kpi-verde { background-color: #DCFCE7; }
+.kpi-amarelo { background-color: #FEF3C7; }
+.kpi-rosa { background-color: #FCE7F3; }
+
+.admin-bloco {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.admin-bloco h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.form-linha {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.admin-duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.admin-duas-colunas .campo-grupo {
+    margin-bottom: 12px;
+}
+
+.admin-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.admin-tabela th,
+.admin-tabela td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.status-pendente {
+    background-color: #FEF3C7;
+    color: #B45309;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-aprovado {
+    background-color: #DCFCE7;
+    color: #15803D;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.btn-aprovar {
+    background-color: #10B981;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-recusar {
+    background-color: #EF4444;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE PARA TELAS MENORES */
+@media (max-width: 900px) {
+    .hero-container,
+    .inscricao-box,
+    .admin-duas-colunas,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lists-total {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categorias-grid,
+    .eventos-grid,
+    .noticias-grid,
+    .admin-kpis,
+    .form-linha {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-layout {
+        grid-template-columns: 1fr;
+    }
+}

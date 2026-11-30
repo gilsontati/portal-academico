@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerir cursos</title>
+    <link rel="stylesheet" href="../style/curso.css">
+    <link rel="stylesheet" href="../style/admin.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Portal Admin</h2>
+        <nav>
+            <a href="index.html">Painel</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="cursos.html" class="active">Cursos</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <div class="topbar">
+            <h1>Gestão de cursos</h1>
+        </div>
+
+        <section class="card">
+            <h2 id="form-titulo">Criar curso</h2>
+
+            <form id="curso-form">
+                <input type="hidden" id="curso-id">
+
+                <input id="nome" type="text" placeholder="Nome do curso" required>
+
+                <textarea id="descricao" placeholder="Descrição do curso" required></textarea>
+
+                <input id="duracao" type="text" placeholder="Duração (ex.: 6 meses)" required>
+                git add .
+                <input id="grau" type="text" placeholder="Grau ou certificado" required>
+
+                <input id="professor" type="text" placeholder="Nome do professor" required>
+
+                <input id="preco" type="number" min="0" placeholder="Preço em Kz" required>
+
+                <input
+                id="imagem"
+                type="file"
+                accept="image/jpeg,image/png,image/webp,image/gif"
+            >
+
+                <button type="submit">Guardar curso</button>
+                <button type="button" class="secondary" id="cancelar-edicao" hidden>
+                    Cancelar edição
+                </button>
+            </form>
+
+            <p class="message" id="mensagem"></p>
+        </section>
+
+        <section class="card">
+            <h2>Cursos existentes</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Curso</th>
+                            <th>Professor</th>
+                            <th>Preço</th>
+                            <th>Acções</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-cursos"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="/src/js/admin.js"></script>
+<script src="/src/js/cursos.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* CURSOS */
+
+#curso-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#curso-form input,
+#curso-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+}
+
+#curso-form input:focus,
+#curso-form textarea:focus {
+    border-color: #2563eb;
+}
+
+#curso-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#curso-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#curso-form button:hover {
+    background: #1d4ed8;
+}
+
+#curso-form button.secondary {
+    background: #6b7280;
+}
+
+#curso-form button.secondary:hover {
+    background: #4b5563;
+}
+
+#lista-cursos td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+#lista-cursos .actions {
+    display: flex;
+    gap: 8px;
+}
+
+#lista-cursos button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: #fff;
+}
+
+#lista-cursos button.danger {
+    background: #dc2626;
+}
+
+#lista-cursos button:hover {
+    opacity: 0.85;
+}
+
+#mensagem {
+    margin-top: 12px;
+    font-size: 14px;
+}
