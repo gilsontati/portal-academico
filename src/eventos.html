@@ -1,81 +1,72 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerir eventos</title>
+    <title>Painel Administrativo — Portal Académico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/admin.css">
 </head>
 <body>
 
 <div class="layout">
 
-    <aside class="sidebar">
-        <h2>Portal Admin</h2>
-        <nav>
-            <a href="index.html">Painel</a>
-            <a href="eventos.html" class="active">Eventos</a>
-            <a href="noticias.html">Notícias</a>
-            <a href="cursos.html">Cursos</a>
-        </nav>
+    <aside class="sidebar" aria-label="Navegação do painel administrativo">
+        <div class="sidebar-topo">
+            <h2>Portal<span>Admin</span></h2>
+
+            <nav>
+                <a href="index.html" class="active">Painel</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="noticias.html">Notícias</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="inscricoes.html">inscricoes</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-rodape">
+            <a href="index.html">Ver portal público</a>
+        </div>
     </aside>
 
     <main class="main">
 
         <div class="topbar">
-            <h1>Gestão de eventos</h1>
+            <div>
+                <span class="eyebrow">Administração</span>
+                <h1>Painel administrativo</h1>
+            </div>
         </div>
 
-        <section class="card">
-            <h2 id="form-titulo">Criar evento</h2>
+        <section class="cards">
+            <div class="card">
+                <h3>Total de eventos</h3>
+                <strong id="total-eventos">0</strong>
+            </div>
 
-            <form id="evento-form">
-                <input type="hidden" id="evento-id">
+            <div class="card">
+                <h3>Total de notícias</h3>
+                <strong id="total-noticias">0</strong>
+            </div>
 
-                <input id="titulo" type="text" placeholder="Título do evento" required>
-
-                <textarea id="descricao" placeholder="Descrição do evento" required></textarea>
-
-                <input id="localizacao" type="text" placeholder="Localização" required>
-
-                <label for="data">Data do evento</label>
-                <input id="data" type="datetime-local" required>
-
-                <input id="imagem" type="text" placeholder="URL da imagem (opcional)">
-
-                <button type="submit">Guardar evento</button>
-                <button type="button" class="secondary" id="cancelar-edicao" hidden>
-                    Cancelar edição
-                </button>
-            </form>
-
-            <p class="message" id="mensagem"></p>
+            <div class="card">
+                <h3>Total de cursos</h3>
+                <strong id="total-cursos">0</strong>
+            </div>
         </section>
 
         <section class="card">
-            <h2>Eventos existentes</h2>
-
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Título</th>
-                            <th>Localização</th>
-                            <th>Data</th>
-                            <th>Acções</th>
-                        </tr>
-                    </thead>
-                    <tbody id="lista-eventos"></tbody>
-                </table>
-            </div>
+            <h2>Gestão do portal</h2>
+            <p>Selecciona uma secção no menu para gerir os conteúdos.</p>
         </section>
 
     </main>
 </div>
 
 <script src="/src/js/admin.js"></script>
-<script src="/src/js/eventos.js"></script>
+<script src="/src/js/dashboard.js"></script>
 
 </body>
 </html>

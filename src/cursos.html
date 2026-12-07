@@ -1,10 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerir cursos</title>
+    <title>Gerir cursos — Portal Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style/curso.css">
     <link rel="stylesheet" href="../style/admin.css">
 </head>
@@ -12,20 +14,30 @@
 
 <div class="layout">
 
-    <aside class="sidebar">
-        <h2>Portal Admin</h2>
-        <nav>
-            <a href="index.html">Painel</a>
-            <a href="eventos.html">Eventos</a>
-            <a href="noticias.html">Notícias</a>
-            <a href="cursos.html" class="active">Cursos</a>
-        </nav>
+    <aside class="sidebar" aria-label="Navegação do painel administrativo">
+        <div class="sidebar-topo">
+            <h2>Portal<span>Admin</span></h2>
+            <nav>
+                <a href="index.html">Painel</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="noticias.html">Notícias</a>
+                <a href="cursos.html" class="active">Cursos</a>
+                <a href="inscricoes.html">inscricoes</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-rodape">
+            <a href="index.html">Ver portal público</a>
+        </div>
     </aside>
 
     <main class="main">
 
         <div class="topbar">
-            <h1>Gestão de cursos</h1>
+            <div>
+                <span class="eyebrow">Catálogo Académico</span>
+                <h1>Gestão de cursos</h1>
+            </div>
         </div>
 
         <section class="card">
@@ -34,28 +46,55 @@
             <form id="curso-form">
                 <input type="hidden" id="curso-id">
 
-                <input id="nome" type="text" placeholder="Nome do curso" required>
+                <div class="campo">
+                    <label for="nome">Nome do curso</label>
+                    <input id="nome" type="text" placeholder="Ex.: Engenharia de Software e Dados" required>
+                </div>
 
-                <textarea id="descricao" placeholder="Descrição do curso" required></textarea>
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <textarea id="descricao" placeholder="Objetivos do curso, competências e formato" required></textarea>
+                </div>
 
-                <input id="duracao" type="text" placeholder="Duração (ex.: 6 meses)" required>
-                git add .
-                <input id="grau" type="text" placeholder="Grau ou certificado" required>
+                <div class="form-grid-2">
+                    <div class="campo">
+                        <label for="duracao">Duração</label>
+                        <input id="duracao" type="text" placeholder="Ex.: 6 meses" required>
+                    </div>
 
-                <input id="professor" type="text" placeholder="Nome do professor" required>
+                    <div class="campo">
+                        <label for="grau">Grau ou certificado</label>
+                        <input id="grau" type="text" placeholder="Ex.: Certificado profissional" required>
+                    </div>
+                </div>
 
-                <input id="preco" type="number" min="0" placeholder="Preço em Kz" required>
+                <div class="form-grid-2">
+                    <div class="campo">
+                        <label for="professor">Professor responsável</label>
+                        <input id="professor" type="text" placeholder="Ex.: Prof. Dr. António Silva" required>
+                    </div>
 
-                <input
-                id="imagem"
-                type="file"
-                accept="image/jpeg,image/png,image/webp,image/gif"
-            >
+                    <div class="campo">
+                        <label for="preco">Preço <span class="opcional">(Kz)</span></label>
+                        <input id="preco" type="number" min="0" placeholder="Ex.: 45000" required>
+                    </div>
+                </div>
 
-                <button type="submit">Guardar curso</button>
-                <button type="button" class="secondary" id="cancelar-edicao" hidden>
-                    Cancelar edição
-                </button>
+                <div class="campo">
+                    <label for="imagem">Imagem de capa <span class="opcional">(JPEG, PNG, WebP, GIF)</span></label>
+                    <input
+                        id="imagem"
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp,image/gif"
+                    >
+                </div>
+
+                <div class="form-acoes">
+                    <button type="submit">Guardar curso</button>
+                    <button type="button" class="secondary" id="cancelar-edicao" hidden>
+                        Cancelar edição
+                    </button>
+                </div>
             </form>
 
             <p class="message" id="mensagem"></p>

@@ -1,79 +1,100 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerir notícias</title>
+    <title>Gerir notícias — Portal Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/admin.css">
 </head>
 <body>
 
 <div class="layout">
 
-    <aside class="sidebar">
-        <h2>Portal Admin</h2>
-        <nav>
-            <a href="index.html">Painel</a>
-            <a href="eventos.html">Eventos</a>
-            <a href="noticias.html" class="active">Notícias</a>
-            <a href="cursos.html">Cursos</a>
-        </nav>
+    <aside class="sidebar" aria-label="Navegação do painel administrativo">
+        <div class="sidebar-topo">
+            <h2>Portal<span>Admin</span></h2>
+            <nav>
+                <a href="index.html">Painel</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="noticias.html" class="active">Notícias</a>
+                <a href="cursos.html">Cursos</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-rodape">
+            <a href="index.html">Ver portal público</a>
+        </div>
     </aside>
 
     <main class="main">
 
         <div class="topbar">
-            <h1>Gestão de notícias</h1>
+            <div>
+                <span class="eyebrow">Conteúdos</span>
+                <h1>Gestão de notícias</h1>
+            </div>
         </div>
 
         <section class="card">
             <h2 id="form-titulo">Criar notícia</h2>
 
-                        
             <form id="noticia-form">
                 <input type="hidden" id="noticia-id">
 
-                <input
-                    id="titulo"
-                    type="text"
-                    placeholder="Título da notícia"
-                    required
-                >
+                <div class="campo">
+                    <label for="titulo">Título</label>
+                    <input
+                        id="titulo"
+                        type="text"
+                        placeholder="Ex.: Abertura das candidaturas para o ano letivo"
+                        required
+                    >
+                </div>
 
-                <textarea
-                    id="conteudo"
-                    placeholder="Conteúdo da notícia"
-                    required
-                ></textarea>
+                <div class="campo">
+                    <label for="conteudo">Conteúdo</label>
+                    <textarea
+                        id="conteudo"
+                        placeholder="Escreva o texto principal da notícia ou edital"
+                        required
+                    ></textarea>
+                </div>
 
-                <input
-                    id="categoria"
-                    type="text"
-                    placeholder="Categoria"
-                    required
-                >
+                <div class="form-grid-2">
+                    <div class="campo">
+                        <label for="categoria">Categoria</label>
+                        <input
+                            id="categoria"
+                            type="text"
+                            placeholder="Ex.: Académico, Edital, Pesquisa"
+                            required
+                        >
+                    </div>
 
-                <label for="imagem">Imagem da notícia</label>
+                    <div class="campo">
+                        <label for="imagem">Imagem da notícia <span class="opcional">(JPEG, PNG, WebP, GIF)</span></label>
+                        <input
+                            id="imagem"
+                            type="file"
+                            accept="image/jpeg,image/png,image/webp,image/gif"
+                        >
+                    </div>
+                </div>
 
-                <input
-                    id="imagem"
-                    type="file"
-                    accept="image/jpeg,image/png,image/webp,image/gif"
-                >
-
-                <button type="submit">Guardar notícia</button>
-
-                <button
-                    type="button"
-                    class="secondary"
-                    id="cancelar-edicao"
-                    hidden
-                >
-                    Cancelar edição
-                </button>
-            </form>
-
+                <div class="form-acoes">
+                    <button type="submit">Guardar notícia</button>
+                    <button
+                        type="button"
+                        class="secondary"
+                        id="cancelar-edicao"
+                        hidden
+                    >
+                        Cancelar edição
+                    </button>
+                </div>
             </form>
 
             <p class="message" id="mensagem"></p>

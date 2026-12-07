@@ -4,7 +4,7 @@ const API_URL = 'http://127.0.0.1:3000/api';
 // Requisições à API
 
 async function api(endpoint, options = {}) {
-    const headers = { ...options.headers };
+    const headers = { ...options.headers }
 
     // Só definir JSON quando o corpo não for FormData
     if (!(options.body instanceof FormData) && options.body !== undefined) {

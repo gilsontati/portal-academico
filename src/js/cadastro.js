@@ -1,22 +1,22 @@
-const API_URL = 'http://127.0.0.1:3000/api';
+const API_URL = 'http://127.0.0.1:3000/api'
 
-const cadastroForm = document.getElementById('cadastro-form');
-const mensagem = document.getElementById('mensagem');
-const cadastroButton = document.getElementById('cadastro-button');
+const cadastroForm = document.getElementById('cadastro-form')
+const mensagem = document.getElementById('mensagem')
+const cadastroButton = document.getElementById('cadastro-button')
 
 cadastroForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
-    mensagem.textContent = '';
+    mensagem.textContent = ''
 
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const password = document.getElementById('password').value;
-    const confirmPassword = document.getElementById('confirm-password').value;
+    const name = document.getElementById('name').value.trim()
+    const email = document.getElementById('email').value.trim()
+    const password = document.getElementById('password').value
+    const confirmPassword = document.getElementById('confirm-password').value
 
     if (password !== confirmPassword) {
-        mensagem.textContent = 'As palavras-passe não coincidem.';
-        return;
+        mensagem.textContent = 'As palavras-passe não coincidem.'
+        return
     }
 
     if (password.length < 8) {
